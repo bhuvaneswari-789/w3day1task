@@ -1,0 +1,84 @@
+2025-09-15 11:51:42 [main] INFO  com.example.w3day1task.W3day1taskApplication - Starting W3day1taskApplication using Java 17.0.11 with PID 15132 (C:\Users\ptpl-669\Documents\workspace-spring-tool-suite-4-4.22.1.RELEASE\w3day1task\target\classes started by PTPL-669 in C:\Users\ptpl-669\Documents\workspace-spring-tool-suite-4-4.22.1.RELEASE\w3day1task)
+2025-09-15 11:51:42 [main] DEBUG com.example.w3day1task.W3day1taskApplication - Running with Spring Boot v3.1.5, Spring v6.0.13
+2025-09-15 11:51:42 [main] INFO  com.example.w3day1task.W3day1taskApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-15 11:51:43 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-15 11:51:43 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 25 ms. Found 1 JPA repository interfaces.
+2025-09-15 11:51:43 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-09-15 11:51:43 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-15 11:51:43 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-15 11:51:43 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-09-15 11:51:43 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-15 11:51:43 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 622 ms
+2025-09-15 11:51:43 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-15 11:51:43 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.2.13.Final
+2025-09-15 11:51:43 [main] INFO  org.hibernate.cfg.Environment - HHH000406: Using bytecode reflection optimizer
+2025-09-15 11:51:43 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-15 11:51:43 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-15 11:51:44 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2152fde5
+2025-09-15 11:51:44 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-15 11:51:44 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-15 11:51:44 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-15 11:51:44 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-15 11:51:44 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-15 11:51:44 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-09-15 11:51:44 [main] INFO  com.example.w3day1task.W3day1taskApplication - Started W3day1taskApplication in 2.206 seconds (process running for 2.725)
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  com.example.w3day1task.controller.UserController - Received request to create user: com.example.w3day1task.model.User@27ccfb58
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  com.example.w3day1task.service.UserServiceImpl - Creating user: com.example.w3day1task.model.User@27ccfb58
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  com.example.w3day1task.service.UserServiceImpl - User created with ID: 1
+2025-09-15 11:55:28 [http-nio-8080-exec-1] INFO  com.example.w3day1task.controller.UserController - User created successfully with ID: 1
+2025-09-15 11:55:36 [http-nio-8080-exec-3] INFO  com.example.w3day1task.controller.UserController - Received request to fetch all users
+2025-09-15 11:55:36 [http-nio-8080-exec-3] INFO  com.example.w3day1task.service.UserServiceImpl - Fetching all users
+2025-09-15 11:55:36 [http-nio-8080-exec-3] INFO  com.example.w3day1task.service.UserServiceImpl - Total users fetched: 1
+2025-09-15 11:55:36 [http-nio-8080-exec-3] INFO  com.example.w3day1task.controller.UserController - Fetched 1 users from database
+2025-09-15 11:55:44 [http-nio-8080-exec-5] INFO  com.example.w3day1task.controller.UserController - Received request to search user by email = bhuvan@example.com
+2025-09-15 11:55:44 [http-nio-8080-exec-5] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by email = bhuvan@example.com
+2025-09-15 11:55:44 [http-nio-8080-exec-5] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@760f9b51
+2025-09-15 11:55:51 [http-nio-8080-exec-6] INFO  com.example.w3day1task.controller.UserController - Received request to search user by username = Bhuvan
+2025-09-15 11:55:51 [http-nio-8080-exec-6] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by username = Bhuvan
+2025-09-15 11:55:51 [http-nio-8080-exec-6] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@63aa4e45
+2025-09-15 11:55:57 [http-nio-8080-exec-7] INFO  com.example.w3day1task.controller.UserController - Received request to search user by phoneNumber = 9876543210
+2025-09-15 11:55:57 [http-nio-8080-exec-7] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by phoneNumber = 9876543210
+2025-09-15 11:55:57 [http-nio-8080-exec-7] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@7910b59d
+2025-09-15 11:56:04 [http-nio-8080-exec-8] INFO  com.example.w3day1task.controller.UserController - Received request to search user by dob = 1990-01-01
+2025-09-15 11:56:04 [http-nio-8080-exec-8] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by dob = 1990-01-01
+2025-09-15 11:56:04 [http-nio-8080-exec-8] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@61d41060
+2025-09-15 11:56:11 [http-nio-8080-exec-9] INFO  com.example.w3day1task.controller.UserController - Received request to search user by aadharNumber = 123456789012
+2025-09-15 11:56:11 [http-nio-8080-exec-9] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by aadharNumber = 123456789012
+2025-09-15 11:56:11 [http-nio-8080-exec-9] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@1b1175e1
+2025-09-15 11:56:15 [http-nio-8080-exec-1] INFO  com.example.w3day1task.controller.UserController - Received request to search user by panNumber = ABCDE1234F
+2025-09-15 11:56:15 [http-nio-8080-exec-1] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by panNumber = ABCDE1234F
+2025-09-15 11:56:15 [http-nio-8080-exec-1] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@43a4821c
+2025-09-15 11:56:20 [http-nio-8080-exec-2] INFO  com.example.w3day1task.controller.UserController - Received request to search user by userId = 1
+2025-09-15 11:56:20 [http-nio-8080-exec-2] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by userId = 1
+2025-09-15 11:56:20 [http-nio-8080-exec-2] INFO  com.example.w3day1task.controller.UserController - User found: com.example.w3day1task.model.User@522e1dfb
+2025-09-15 11:56:37 [http-nio-8080-exec-3] INFO  com.example.w3day1task.controller.UserController - Received request to search user by panNumber = ABCDE1234
+2025-09-15 11:56:37 [http-nio-8080-exec-3] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by panNumber = ABCDE1234
+2025-09-15 11:56:37 [http-nio-8080-exec-3] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for panNumber = ABCDE1234
+2025-09-15 11:56:37 [http-nio-8080-exec-3] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for panNumber = ABCDE1234
+2025-09-15 11:56:50 [http-nio-8080-exec-4] INFO  com.example.w3day1task.controller.UserController - Received request to search user by userId = 9
+2025-09-15 11:56:50 [http-nio-8080-exec-4] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by userId = 9
+2025-09-15 11:56:50 [http-nio-8080-exec-4] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for userId = 9
+2025-09-15 11:56:50 [http-nio-8080-exec-4] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for userId = 9
+2025-09-15 11:57:01 [http-nio-8080-exec-5] INFO  com.example.w3day1task.controller.UserController - Received request to search user by aadharNumber = 12345678901
+2025-09-15 11:57:01 [http-nio-8080-exec-5] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by aadharNumber = 12345678901
+2025-09-15 11:57:01 [http-nio-8080-exec-5] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for aadharNumber = 12345678901
+2025-09-15 11:57:01 [http-nio-8080-exec-5] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for aadharNumber = 12345678901
+2025-09-15 11:57:20 [http-nio-8080-exec-7] INFO  com.example.w3day1task.controller.UserController - Received request to search user by dob = 1990-11-01
+2025-09-15 11:57:20 [http-nio-8080-exec-7] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by dob = 1990-11-01
+2025-09-15 11:57:20 [http-nio-8080-exec-7] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for dob = 1990-11-01
+2025-09-15 11:57:20 [http-nio-8080-exec-7] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for dob = 1990-11-01
+2025-09-15 11:57:36 [http-nio-8080-exec-8] INFO  com.example.w3day1task.controller.UserController - Received request to search user by phoneNumber = 9876543219
+2025-09-15 11:57:36 [http-nio-8080-exec-8] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by phoneNumber = 9876543219
+2025-09-15 11:57:36 [http-nio-8080-exec-8] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for phoneNumber = 9876543219
+2025-09-15 11:57:36 [http-nio-8080-exec-8] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for phoneNumber = 9876543219
+2025-09-15 11:57:45 [http-nio-8080-exec-10] INFO  com.example.w3day1task.controller.UserController - Received request to search user by username = Bhuvana
+2025-09-15 11:57:45 [http-nio-8080-exec-10] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by username = Bhuvana
+2025-09-15 11:57:45 [http-nio-8080-exec-10] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for username = Bhuvana
+2025-09-15 11:57:45 [http-nio-8080-exec-10] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for username = Bhuvana
+2025-09-15 11:57:57 [http-nio-8080-exec-9] INFO  com.example.w3day1task.controller.UserController - Received request to search user by email = bhuvana@example.com
+2025-09-15 11:57:57 [http-nio-8080-exec-9] INFO  com.example.w3day1task.service.UserServiceImpl - Searching user by email = bhuvana@example.com
+2025-09-15 11:57:57 [http-nio-8080-exec-9] WARN  com.example.w3day1task.service.UserServiceImpl - No user found for email = bhuvana@example.com
+2025-09-15 11:57:57 [http-nio-8080-exec-9] WARN  com.example.w3day1task.exception.GlobalExceptionHandler - User not found: User not found for email = bhuvana@example.com
