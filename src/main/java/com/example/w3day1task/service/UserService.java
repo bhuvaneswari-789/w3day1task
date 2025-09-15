@@ -20,4 +20,14 @@ public interface UserService {
      * Supported fields: userId, username, email, phoneNumber, dob, aadharNumber, panNumber
      */
     User getUserByField(String field, String value);
+
+    /**
+     * Update an existing user by userId.
+     */
+    User updateUser(Long userId, User updatedUser);
+
+    /**
+     * Delete a user by userId.
+     */
+    boolean deleteUser(Long userId);
 }

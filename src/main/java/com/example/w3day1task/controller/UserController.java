@@ -52,4 +52,38 @@ public class UserController {
         logger.info("User found: {}", user);
         return new ResponseEntity<>(user, HttpStatus.OK);
     }
+
+    /**
+     * Update an existing user by userId.
+     */
+    @PutMapping("/{userId}")
+    public ResponseEntity<?> updateUser(@PathVariable Long userId, @RequestBody User updatedUser) {
+        logger.info("Received request to update user with ID: {}", userId);
+        User user = userService.updateUser(userId, updatedUser);
+        if (user != null) {
+            logger.info("User updated successfully: {}", user);
+            return ResponseEntity.ok(user);
+        } else {
+            logger.warn("User not found with ID: {}", userId);
+            return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                    .body("User not found with ID = " + userId);
+        }
+    }
+
+    /**
+     * Delete a user by userId.
+     */
+    @DeleteMapping("/{userId}")
+    public ResponseEntity<?> deleteUser(@PathVariable Long userId) {
+        logger.info("Received request to delete user with ID: {}", userId);
+        boolean deleted = userService.deleteUser(userId);
+        if (deleted) {
+            logger.info("User deleted successfully with ID: {}", userId);
+            return ResponseEntity.ok("User deleted successfully with ID = " + userId);
+        } else {
+            logger.warn("User not found with ID: {}", userId);
+            return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                    .body("User not found with ID = " + userId);
+        }
+    }
 }

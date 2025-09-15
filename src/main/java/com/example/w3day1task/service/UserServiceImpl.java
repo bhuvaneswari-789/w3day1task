@@ -10,6 +10,7 @@ import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
 import java.util.List;
+import java.util.Optional;
 
 @Service
 public class UserServiceImpl implements UserService {
@@ -62,5 +63,39 @@ public class UserServiceImpl implements UserService {
                 logger.warn("No user found for {} = {}", field, value);
                 return new UserNotFoundException("User not found for " + field + " = " + value);
             });
+    }
+
+    @Override
+    public User updateUser(Long userId, User updatedUser) {
+        logger.info("Attempting to update user with ID: {}", userId);
+        Optional<User> optionalUser = repo.findById(userId);
+        if (optionalUser.isPresent()) {
+            User existingUser = optionalUser.get();
+            existingUser.setUsername(updatedUser.getUsername());
+            existingUser.setEmail(updatedUser.getEmail());
+            existingUser.setPhoneNumber(updatedUser.getPhoneNumber());
+            existingUser.setDob(updatedUser.getDob());
+            existingUser.setAadharNumber(updatedUser.getAadharNumber());
+            existingUser.setPanNumber(updatedUser.getPanNumber());
+            User savedUser = repo.save(existingUser);
+            logger.info("User updated: {}", savedUser);
+            return savedUser;
+        } else {
+            logger.warn("User not found with ID: {}", userId);
+            return null;
+        }
+    }
+
+    @Override
+    public boolean deleteUser(Long userId) {
+        logger.info("Attempting to delete user with ID: {}", userId);
+        if (repo.existsById(userId)) {
+            repo.deleteById(userId);
+            logger.info("User deleted with ID: {}", userId);
+            return true;
+        } else {
+            logger.warn("User not found with ID: {}", userId);
+            return false;
+        }
     }
 }
